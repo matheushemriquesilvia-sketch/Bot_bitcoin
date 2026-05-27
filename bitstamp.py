@@ -41,7 +41,7 @@ def ao_receber_mensagem(ws, mensagem):
 
     if price > 70000:
         vender()
-    elif price < 60000:
+    elif price < 61000:
         comprar()
     else:
         print("Aguardando variação de mercado...")
